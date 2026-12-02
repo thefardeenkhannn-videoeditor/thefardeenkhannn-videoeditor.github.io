@@ -202,6 +202,8 @@ a.pst:hover{transform:scale(1.03) rotate(-1deg)}
 <script>
 /* ===== EDIT THESE: file paths of your videos / images in the repo ===== */
 const WORK=[
+ {t:'Storytelling',c:'#ff8a00',s:'#0a2fc8',v:[['Storytelling/thefardeenkhan_seven_finaldraft_web.mp4','v']]},
+ {t:'Passion Projects',c:'#d6ff2b',s:'#0a2fc8',v:[['videos/passion-1.mp4','h'],['videos/passion-2.mp4','h']]},
  {t:'Culinary & Dining',c:'#ff2e93',s:'#0a2fc8',v:[['videos/culinary-1.mp4','v']]},
  {t:'High-Octane',c:'#ff3b1d',s:'#0a2fc8',v:[['videos/high-octane-horizontal-1.mp4','h'],['videos/high-octane-horizontal-2.mp4','h'],['videos/high-octane-vertical-1.mp4','v'],['videos/high-octane-vertical-2.mp4','v']]},
  {t:'Talking Head & Podcasts',c:'#d6ff2b',s:'#ff2e93',v:[['videos/podcast-1.mp4','v'],['videos/podcast-2.mp4','v']]},
@@ -209,7 +211,6 @@ const WORK=[
  {t:'Vlogs: Long-Form',c:'#d6ff2b',s:'#ff3b1d',v:[['videos/vlog-long-1.mp4','h']]},
  {t:'Fashion & Streetwear',c:'#ff2e93',s:'#17a63a',v:[['videos/fashion-1.mp4','v']]},
  {t:'Motion Design',c:'#ff8a00',s:'#ff2e93',v:[['videos/motion-horizontal-1.mp4','h'],['videos/motion-horizontal-2.mp4','h'],['videos/motion-horizontal-3.mp4','h'],['videos/motion-vertical-1.mp4','v'],['videos/motion-vertical-2.mp4','v']]},
- {t:'Passion Projects',c:'#d6ff2b',s:'#0a2fc8',v:[['videos/passion-1.mp4','h'],['videos/passion-2.mp4','h']]},
  {t:'Visual & Graphic Design',c:'#ff3b1d',s:'#d6ff2b',g:{dir:'design',n:22,ext:'png',cls:'d'}},
  {t:'Stills & Photography',c:'#ff2e93',s:'#ff8a00',g:{dir:'photos',n:34,ext:'jpg',cls:''}}
 ];
@@ -227,6 +228,8 @@ S('<path d="M32 56C4 36 8 10 24 12C30 13 32 18 32 18C32 18 34 13 40 12C56 10 60 
 S('<path d="M32 4L48 30L32 60L16 30Z" fill="#17e04a"/><circle cx="32" cy="32" r="4" fill="#fff"/><path d="M32 36V60"/>'),
 S('<path d="M22 18L26 10H38L42 18" fill="#222"/><rect x="6" y="18" width="52" height="36" rx="5" fill="#333"/><circle cx="32" cy="36" r="12" fill="#6cf"/><circle cx="32" cy="36" r="5" fill="#fff" stroke-width="2"/>')
 ];
+const ICO_ORDER=[6,7,0,1,2,3,4,5,6,8,9].map(i=>ICO[i]);
+ICO.splice(0,ICO.length,...ICO_ORDER);
 const DECO=['trash','floppy','arrow','info','folder-sm','notepad','warnstack','okbtn','warning','floppy'];
 /* ===================================================================== */
 const $=s=>document.querySelector(s), main=$('#work'), list=$('#list');
